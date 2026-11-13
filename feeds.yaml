@@ -1,0 +1,854 @@
+# GTFS feed manifest
+feeds:
+  - id: ct_transit
+    name: "CT Transit"
+    url: https://www.cttransit.com/sites/default/files/gtfs/googlect_transit.zip
+    regions: ["CT"]
+  - id: hartransit
+    name: "HARTransit"
+    url: https://passio3.com/hart/passioTransit/gtfs/google_transit.zip
+    regions: ["CT"]
+  - id: northeastern_connecticut_transit_district_nectd
+    name: "Northeastern Connecticut Transit District (NECTD)"
+    url: https://hosted-gtfs-feeds.s3.amazonaws.com/NECTD/gtfs.zip
+    regions: ["CT"]
+  - id: milford_transit_district_mtd
+    name: "Milford Transit District (MTD)"
+    url: https://hosted-gtfs-feeds.s3.amazonaws.com/Milford/gtfs.zip
+    regions: ["CT"]
+  - id: river_valley_transit_ct
+    name: "River Valley Transit"
+    url: https://data.trilliumtransit.com/gtfs/rivervalley-ct-us/rivervalley-ct-us.zip
+    regions: ["CT"]
+  - id: southeast_area_transit_district_seat
+    name: "Southeast Area Transit District (SEAT)"
+    url: https://gtfs.remix.com/seat_preston_ct_us.zip
+    regions: ["CT"]
+  - id: greater_bridgeport_transit_gbt
+    name: "Greater Bridgeport Transit (GBT)"
+    url: https://data.trilliumtransit.com/gtfs/gbt-ct-us/gbt-ct-us.zip
+    regions: ["CT"]
+  - id: northwestern_connecticut_transit_district_nwctd
+    name: "Northwestern Connecticut Transit District (NWCTD)"
+    url: https://hosted-gtfs-feeds.s3.amazonaws.com/NWCTD/gtfs.zip
+    regions: ["CT"]
+  - id: norwalk_transit_district
+    name: "Norwalk Transit District"
+    url: https://mystop.norwalktransit.com/InfoPoint/gtfs-zip.ashx
+    regions: ["CT"]
+  - id: uconn_huskygo_windham_region_transit_district_wrtd
+    name: "UConn HuskyGO / Windham Region Transit District (WRTD)"
+    url: https://passio3.com/uconn/passioTransit/gtfs/google_transit.zip
+    regions: ["CT"]
+  - id: hartford_line
+    name: "Hartford Line"
+    url: https://ctrides.com/hlgtfs.zip
+    regions: ["CT"]
+  - id: amtrak
+    name: "Amtrak"
+    url: https://content.amtrak.com/content/gtfs/GTFS.zip
+    regions: ["interstate"]
+  - id: trailways_adirondack_new_york_pine_hill_burlington
+    name: "Trailways (Adirondack / New York / Pine Hill / Burlington)"
+    url: https://cmscdn.trailways.com/gtfs/trailways_gtfs.zip
+    regions: ["interstate"]
+  - id: trans_bridge_lines
+    name: "Trans-Bridge Lines"
+    url: https://www.njtransit.com/Trans-Bridge_bus_data.zip
+    regions: ["PA", "NJ", "NY"]
+  - id: coach_usa_megabus
+    name: "Coach USA / Megabus"
+    url: https://api.prod.coachusa.com/gtfs
+    regions: ["interstate"]
+  - id: vermont_translines
+    name: "Vermont Translines"
+    url: https://data.trilliumtransit.com/gtfs/vttranslines-vt-us/vttranslines-vt-us.zip
+    regions: ["VT", "NY"]
+  - id: waldo_community_action_partners_wcap
+    name: "Waldo Community Action Partners (WCAP)"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/12036/WCAP_GTFS_ZIP.zip
+    regions: ["ME"]
+  - id: west_s_bus_service
+    name: "West's Bus Service"
+    url: http://westbusservice.com/west_gtfs.zip
+    regions: ["ME"]
+  - id: bangor_community_connector
+    name: "Bangor Community Connector"
+    url: https://passio3.com/bangor/passioTransit/gtfs/google_transit.zip
+    regions: ["ME"]
+  - id: western_maine_transportation_services_wmts
+    name: "Western Maine Transportation Services (WMTS)"
+    url: https://wmtsgtfs.blob.core.windows.net/$web/WMTS_GTFS.zip
+    regions: ["ME"]
+  - id: greater_portland_metro
+    name: "Greater Portland METRO"
+    url: https://gtfs.gptd.cadavl.com/GPTD/GTFS/GTFS_GPTD.zip
+    regions: ["ME"]
+  - id: bsoob_transit
+    name: "BSOOB Transit"
+    url: https://gtfs.remix.com/bsoob_transit_biddeford_me_us.zip
+    regions: ["ME"]
+  - id: casco_bay_lines
+    name: "Casco Bay Lines"
+    url: https://gtfs.remix.com/Casco_Bay_Lines_Portland_ME_USA.zip
+    regions: ["ME"]
+  - id: lakes_region_explorer
+    name: "Lakes Region Explorer"
+    url: https://data.trilliumtransit.com/gtfs/rtp-me-us/rtp-me-us.zip
+    regions: ["ME"]
+  - id: citylink_lewiston_auburn_transit_committee
+    name: "citylink / Lewiston-Auburn Transit Committee"
+    url: https://www.avcog.org/DocumentCenter/View/5613
+    regions: ["ME"]
+  - id: york_county_community_action_corporation_yccac
+    name: "York County Community Action Corporation (YCCAC)"
+    url: https://gtfs.remix.com/york_county_community_action_corporation_us.zip
+    regions: ["ME"]
+  - id: island_explorer
+    name: "Island Explorer"
+    url: https://www.nps.gov/external-resources/gtfs/acad/island-explorer.zip
+    regions: ["ME"]
+  - id: town_of_cranberry_isles_commuter_ferry
+    name: "Town of Cranberry Isles Commuter Ferry"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13051/CranberryIslesGTFS.zip
+    regions: ["ME"]
+  - id: massachusetts_bay_transportation_authority_mbta
+    name: "Massachusetts Bay Transportation Authority (MBTA)"
+    url: https://cdn.mbta.com/MBTA_GTFS.zip
+    regions: ["MA"]
+  - id: berkshire_regional_transit_authority_brta
+    name: "Berkshire Regional Transit Authority (BRTA)"
+    url: https://data.trilliumtransit.com/gtfs/berkshire-ma-us/berkshire-ma-us.zip
+    regions: ["MA"]
+  - id: brockton_area_transit_authority_bat
+    name: "Brockton Area Transit Authority (BAT)"
+    url: https://data.trilliumtransit.com/gtfs/brockton-ma-us/brockton-ma-us.zip
+    regions: ["MA"]
+  - id: cape_ann_transportation_authority_cata
+    name: "Cape Ann Transportation Authority (CATA)"
+    url: https://data.trilliumtransit.com/gtfs/capeann-ma-us/capeann-ma-us.zip
+    regions: ["MA"]
+  - id: cape_cod_regional_transit_authority_ccrta
+    name: "Cape Cod Regional Transit Authority (CCRTA)"
+    url: https://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us.zip
+    regions: ["MA"]
+  - id: franklin_regional_transit_authority_frta
+    name: "Franklin Regional Transit Authority (FRTA)"
+    url: https://data.trilliumtransit.com/gtfs/frta-ma-us/frta-ma-us.zip
+    regions: ["MA"]
+  - id: greater_attleboro_taunton_regional_transit_authority_gatra
+    name: "Greater Attleboro Taunton Regional Transit Authority (GATRA)"
+    url: https://gtfs.gatra.cadavl.com/GATRA/GTFS/GTFS_GATRA.zip
+    regions: ["MA"]
+  - id: lowell_regional_transit_authority_lrta
+    name: "Lowell Regional Transit Authority (LRTA)"
+    url: https://gtfs.lrta.cadavl.com/LRTA/GTFS/GTFS_LRTA.zip
+    regions: ["MA"]
+  - id: merrimack_valley_transit_meva
+    name: "Merrimack Valley Transit (MeVa)"
+    url: https://data.trilliumtransit.com/gtfs/merrimackvalley-ma-us/merrimackvalley-ma-us.zip
+    regions: ["MA"]
+  - id: metrowest_regional_transit_authority_mwrta
+    name: "MetroWest Regional Transit Authority (MWRTA)"
+    url: http://vc.mwrta.com/gtfs/google_transit.zip
+    regions: ["MA"]
+  - id: montachusett_regional_transit_authority_mart
+    name: "Montachusett Regional Transit Authority (MART)"
+    url: https://data.trilliumtransit.com/gtfs/montachusett-ma-us/montachusett-ma-us.zip
+    regions: ["MA"]
+  - id: nantucket_regional_transit_authority_nrta_the_wave
+    name: "Nantucket Regional Transit Authority (NRTA) / The Wave"
+    url: https://data.trilliumtransit.com/gtfs/nantucket-ma-us/nantucket-ma-us.zip
+    regions: ["MA"]
+  - id: pioneer_valley_transit_authority_pvta
+    name: "Pioneer Valley Transit Authority (PVTA)"
+    url: https://www.pvta.com/g_trans/google_transit.zip
+    regions: ["MA"]
+  - id: southeastern_regional_transit_authority_srta
+    name: "Southeastern Regional Transit Authority (SRTA)"
+    url: https://data.trilliumtransit.com/gtfs/srta-ma-us/srta-ma-us.zip
+    regions: ["MA"]
+  - id: vineyard_transit_authority_vta
+    name: "Vineyard Transit Authority (VTA)"
+    url: https://data.trilliumtransit.com/gtfs/marthasvineyard-ma-us/marthasvineyard-ma-us.zip
+    regions: ["MA"]
+  - id: worcester_regional_transit_authority_wrta
+    name: "Worcester Regional Transit Authority (WRTA)"
+    url: https://gtfs.wrta.cadavl.com/WRTA/GTFS/GTFS_WRTA.zip
+    regions: ["MA"]
+  - id: lexpress
+    name: "Lexpress"
+    url: https://passio3.com/lexpress/passioTransit/gtfs/google_transit.zip
+    regions: ["MA"]
+  - id: bay_state_cruise_company
+    name: "Bay State Cruise Company"
+    url: https://data.trilliumtransit.com/gtfs/baystatecruisecompany-ma-us/baystatecruisecompany-ma-us.zip
+    regions: ["MA"]
+  - id: cuttyhunk_ferry_company
+    name: "Cuttyhunk Ferry Company"
+    url: https://data.trilliumtransit.com/gtfs/cuttyhunkferryco-ma-us/cuttyhunkferryco-ma-us.zip
+    regions: ["MA"]
+  - id: freedom_cruise_line
+    name: "Freedom Cruise Line"
+    url: https://data.trilliumtransit.com/gtfs/freedomcruiseline-ma-us/freedomcruiseline-ma-us.zip
+    regions: ["MA"]
+  - id: hy_line_cruises
+    name: "Hy-Line Cruises"
+    url: https://data.trilliumtransit.com/gtfs/hylinecruises-ma-us/hylinecruises-ma-us.zip
+    regions: ["MA"]
+  - id: patriots_party_boats
+    name: "Patriots Party Boats"
+    url: https://data.trilliumtransit.com/gtfs/patriotpartyboats-ma-us/patriotpartyboats-ma-us.zip
+    regions: ["MA"]
+  - id: plymouth_and_brockton
+    name: "Plymouth & Brockton"
+    url: https://data.trilliumtransit.com/gtfs/plymouthbrockton-ma-us/plymouthbrockton-ma-us.zip
+    regions: ["MA"]
+  - id: yankee_line
+    name: "Yankee Line"
+    url: https://data.trilliumtransit.com/gtfs/yankeeline-ma-us/yankeeline-ma-us.zip
+    regions: ["MA"]
+  - id: massport
+    name: "Massport"
+    url: https://data.trilliumtransit.com/gtfs/massport-ma-us/massport-ma-us.zip
+    regions: ["MA"]
+  - id: middlesex_3_tma
+    name: "Middlesex 3 TMA"
+    url: https://data.trilliumtransit.com/gtfs/middlesex-ma-us/middlesex-ma-us.zip
+    regions: ["MA"]
+  - id: blue_apple_bus_company
+    name: "Blue Apple Bus Company"
+    url: https://data.trilliumtransit.com/gtfs/blueapplebus-ma-us/blueapplebus-ma-us.zip
+    regions: ["MA"]
+  - id: boston_harbor_islands_ferry
+    name: "Boston Harbor Islands Ferry"
+    url: https://www.nps.gov/external-resources/gtfs/boha/boston-harbor-islands-ferry.zip
+    regions: ["MA"]
+  - id: cathleen_stone_island_ferry
+    name: "Cathleen Stone Island Ferry"
+    url: https://www.nps.gov/external-resources/gtfs/boha/cathleen-stone-island-ferry.zip
+    regions: ["MA"]
+  - id: the_steamship_authority
+    name: "The Steamship Authority"
+    url: https://www-steamship-assets.s3.amazonaws.com/versioned_downloadable_forms/path/2025_gtfs_copy1.zip
+    regions: ["MA"]
+  - id: north_country_transit
+    name: "North Country Transit"
+    url: https://tricountytransit.org/GTFS/GTFS.zip
+    regions: ["NH"]
+  - id: advance_transit
+    name: "Advance Transit"
+    url: https://data.trilliumtransit.com/gtfs/advancetransit-vt-us/advancetransit-vt-us.zip
+    regions: ["NH"]
+  - id: sullivan_county_transportation
+    name: "Sullivan County Transportation"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11917/sct_agency.zip
+    regions: ["NH"]
+  - id: concord_area_transit
+    name: "Concord Area Transit"
+    url: https://cnhrpc.org/wp-content/uploads/cat-nh-us.zip
+    regions: ["NH"]
+  - id: cooperative_alliance_for_seacoast_transportation_coast
+    name: "Cooperative Alliance for Seacoast Transportation (COAST)"
+    url: https://coastbus.org/sites/default/files/google_transit/google_transit.zip
+    regions: ["NH"]
+  - id: wildcat_transit
+    name: "Wildcat Transit"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11637/google_transit.zip
+    regions: ["NH"]
+  - id: manchester_transit_authority
+    name: "Manchester Transit Authority"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/7841/NHMTAGTFS.zip
+    regions: ["NH"]
+  - id: city_express
+    name: "City Express"
+    url: https://www.swrpc.org/wp-content/uploads/2024/03/HCS_GTFS.zip
+    regions: ["NH"]
+  - id: nashua_transit_system
+    name: "Nashua Transit System"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11685/Nashua_Transit_System_GTFS.zip
+    regions: ["NH"]
+  - id: boston_express
+    name: "Boston Express"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11782/GTFS.zip
+    regions: ["NH"]
+  - id: lakeland_bus_lines
+    name: "Lakeland Bus Lines"
+    url: https://www.njtransit.com/LakelandBusLines_bus_data.zip
+    regions: ["NJ"]
+  - id: cross_county_connection_burlink
+    name: "Cross County Connection / BurLink"
+    url: https://www.njtransit.com/BurlingtonShuttles_bus_data.zip
+    regions: ["NJ"]
+  - id: somerset_county
+    name: "Somerset County"
+    url: https://www.njtransit.com/SomersetCounty_bus_data.zip
+    regions: ["NJ"]
+  - id: greater_mercer_tma_ocean_ride_rt_130_connection_z_line
+    name: "Greater Mercer TMA / Ocean Ride / Rt 130 Connection / Z Line"
+    url: https://gmtma.org/wp-content/uploads/2023/07/gmtma_gtfs_07182023-1.zip
+    regions: ["NJ"]
+  - id: princeton_university_tigertransit
+    name: "Princeton University TigerTransit"
+    url: https://princeton.tripshot.com/v1/gtfs.zip
+    regions: ["NJ"]
+  - id: rutgers_university_bus
+    name: "Rutgers University Bus"
+    url: https://rutgers.tripshot.com/v1/gtfs.zip?regionId=CA558DDC-D7F2-4B48-9CAC-DEEA1134F820
+    regions: ["NJ"]
+  - id: patco_speedline
+    name: "PATCO Speedline"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13562/PATCO_GTFS.zip
+    regions: ["NJ"]
+  - id: capital_district_transportation_authority_cdta
+    name: "Capital District Transportation Authority (CDTA)"
+    url: https://www.cdta.org/schedules/google_transit.zip
+    regions: ["NY"]
+  - id: access_allegany
+    name: "Access Allegany"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Access_Allegany.zip
+    regions: ["NY"]
+  - id: broome_county_transit
+    name: "Broome County Transit"
+    url: https://www.gobroomecounty.com/sites/default/files/dept/transit/BCT_GTFS.zip
+    regions: ["NY"]
+  - id: olean_area_transit
+    name: "Olean Area Transit"
+    url: https://passio3.com/oats/passioTransit/gtfs/google_transit.zip
+    regions: ["NY"]
+  - id: central_new_york_regional_transportation_authority_centro
+    name: "Central New York Regional Transportation Authority (Centro)"
+    url: https://www.centro.org/CentroGTFS/CentroGTFS.zip
+    regions: ["NY"]
+  - id: chq_transit_carts
+    name: "CHQ Transit (CARTS)"
+    url: https://s3.amazonaws.com/datatools-511ny/public/CARTS_Chautauqua_Area_Regional_Transit_System_-_City_Routes.zip
+    regions: ["NY"]
+  - id: chemung_c_tran
+    name: "Chemung C-TRAN"
+    url: https://passio3.com/chemung/passioTransit/gtfs/google_transit.zip
+    regions: ["NY"]
+  - id: chenango_county_public_transit
+    name: "Chenango County Public Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Chenango_First_Transit.zip
+    regions: ["NY"]
+  - id: clinton_county_public_transit
+    name: "Clinton County Public Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Clinton_County_Public_Transit.zip
+    regions: ["NY"]
+  - id: north_country_express_transit
+    name: "North Country Express Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/North_Country_Express.zip
+    regions: ["NY"]
+  - id: columbia_county_public_transportation
+    name: "Columbia County Public Transportation"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Columbia_County_Public_Transit.zip
+    regions: ["NY"]
+  - id: dutchess_county_public_transit
+    name: "Dutchess County Public Transit"
+    url: https://s3.amazonaws.com/etatransit.gtfs/dutchesscounty.etaspot.net/gtfs.zip
+    regions: ["NY"]
+  - id: niagara_frontier_transportation_authority_nfta_bus
+    name: "Niagara Frontier Transportation Authority (NFTA) Bus"
+    url: https://metro.nfta.com/__googletransit/google_transit.zip
+    regions: ["NY"]
+  - id: niagara_frontier_transportation_authority_nfta_rail
+    name: "Niagara Frontier Transportation Authority (NFTA) Rail"
+    url: https://metro.nfta.com/__googletransit/rail/google_transit.zip
+    regions: ["NY"]
+  - id: essex_county_public_transportation
+    name: "Essex County Public Transportation"
+    url: https://essexcountytransit.etch.app/api/exports/gtfs
+    regions: ["NY"]
+  - id: franklin_county_public_transportation
+    name: "Franklin County Public Transportation"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Franklin_County_Public_Transportation.zip
+    regions: ["NY"]
+  - id: gloversville_transit_system
+    name: "Gloversville Transit System"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Gloversville_Transit_System.zip
+    regions: ["NY"]
+  - id: rts_genesee
+    name: "RTS Genesee"
+    url: https://scheduledata.rgrta.com/Regionals/Genesee.zip
+    regions: ["NY"]
+  - id: greene_county_transit
+    name: "Greene County Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Greene_County_Transit.zip
+    regions: ["NY"]
+  - id: birnie_bus
+    name: "Birnie Bus"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Birnie_Bus.zip
+    regions: ["NY"]
+  - id: watertown_citibus
+    name: "Watertown CitiBus"
+    url: https://passio3.com/watertown/passioTransit/gtfs/google_transit.zip
+    regions: ["NY"]
+  - id: jefferson_county_public_transit_jcpt
+    name: "Jefferson County Public Transit (JCPT)"
+    url: https://feeds.gtfsfoundry.com/feeds/JCPT-NY-045/static.zip
+    regions: ["NY"]
+  - id: lewis_county_public_transportation
+    name: "Lewis County Public Transportation"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Lewis_County.zip
+    regions: ["NY"]
+  - id: rts_livingston
+    name: "RTS Livingston"
+    url: https://scheduledata.rgrta.com/Regionals/Livingston.zip
+    regions: ["NY"]
+  - id: madison_county_transit
+    name: "Madison County Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Madison_Transit_Services.zip
+    regions: ["NY"]
+  - id: rts_monroe
+    name: "RTS Monroe"
+    url: http://scheduledata.rgrta.com/google_transit.zip
+    regions: ["NY"]
+  - id: glen_cove_bus
+    name: "Glen Cove Bus"
+    url: https://s3.amazonaws.com/datatools-511ny/public/City_Of_Glen_Cove.zip
+    regions: ["NY"]
+  - id: long_beach_bus
+    name: "Long Beach Bus"
+    url: https://s3.amazonaws.com/datatools-511ny/public/City_of_Long_Beach.zip
+    regions: ["NY"]
+  - id: huntington_area_rapid_transit_hart
+    name: "Huntington Area Rapid Transit (HART)"
+    url: https://s3.amazonaws.com/datatools-511ny/public/HART_Huntington_Area_Rapid_Transit.zip
+    regions: ["NY"]
+  - id: connect_niagara
+    name: "Connect Niagara"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Niagara_County.zip
+    regions: ["NY"]
+  - id: rts_ontario
+    name: "RTS Ontario"
+    url: https://scheduledata.rgrta.com/Regionals/Ontario.zip
+    regions: ["NY"]
+  - id: middletown_area_transit
+    name: "Middletown Area Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/TransitOrange_-_Middletown_Area_Transit.zip
+    regions: ["NY"]
+  - id: newburgh_area_transit
+    name: "Newburgh Area Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/TransitOrange_-_Newburgh_Area_Transit.zip
+    regions: ["NY"]
+  - id: kiryas_joel_area_transit
+    name: "Kiryas Joel Area Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/TransitOrange_-_Kiryas_Joel_Area_Transit.zip
+    regions: ["NY"]
+  - id: newburgh_beacon_bridge_shuttle
+    name: "Newburgh-Beacon Bridge Shuttle"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Newburgh-Beacon_Bridge_Shuttle.zip
+    regions: ["NY"]
+  - id: monroe_bus_lines
+    name: "Monroe Bus Lines"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Monroe_Bus_Lines_-_Kiryas_Yoel.zip
+    regions: ["NY"]
+  - id: monsey_trails
+    name: "Monsey Trails"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Monsey_Trails.zip
+    regions: ["NY"]
+  - id: town_of_warwick
+    name: "Town of Warwick"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Town_of_Warwick.zip
+    regions: ["NY"]
+  - id: rts_orleans
+    name: "RTS Orleans"
+    url: https://scheduledata.rgrta.com/Regionals/Orleans.zip
+    regions: ["NY"]
+  - id: oswego_county_public_transit_opt
+    name: "Oswego County Public Transit (OPT)"
+    url: https://gtfs.remix.com/oswego_county_us.zip
+    regions: ["NY"]
+  - id: oneonta_public_transit
+    name: "Oneonta Public Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Oneonta_Public_Transportation.zip
+    regions: ["NY"]
+  - id: otsego_express
+    name: "Otsego Express"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Otsego_Express_Public_Transit.zip
+    regions: ["NY"]
+  - id: putnam_area_rapid_transit_part
+    name: "Putnam Area Rapid Transit (PART)"
+    url: https://s3.amazonaws.com/datatools-511ny/public/PART_Putnam_Area_Rapid_Transit.zip
+    regions: ["NY"]
+  - id: rensselaer_county_yankee_trails
+    name: "Rensselaer County / Yankee Trails"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Rensselaer_County_Yankee_Trails.zip
+    regions: ["NY"]
+  - id: clarkstown_mini_trans
+    name: "Clarkstown Mini-Trans"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Clarkstown_Mini_Trans.zip
+    regions: ["NY"]
+  - id: transport_of_rockland_tor
+    name: "Transport of Rockland (TOR)"
+    url: https://s3.amazonaws.com/datatools-511ny/public/TOR_Transport_of_Rockland.zip
+    regions: ["NY"]
+  - id: st_lawrence_county_public_transportation
+    name: "St. Lawrence County Public Transportation"
+    url: https://passio3.com/stlawrence/passioTransit/gtfs/google_transit.zip
+    regions: ["NY"]
+  - id: mechanicville_public_transit
+    name: "Mechanicville Public Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/City_of_Mechanicville_Public_Transit.zip
+    regions: ["NY"]
+  - id: schoharie_county_public_transit
+    name: "Schoharie County Public Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Schoharie_County_Public_Transit.zip
+    regions: ["NY"]
+  - id: schuyler_county_transit
+    name: "Schuyler County Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Schuyler_County_Transit.zip
+    regions: ["NY"]
+  - id: seneca_transit_system
+    name: "Seneca Transit System"
+    url: https://passio3.com/senecanation/passioTransit/gtfs/google_transit.zip
+    regions: ["NY"]
+  - id: rts_seneca
+    name: "RTS Seneca"
+    url: https://scheduledata.rgrta.com/Regionals/Seneca.zip
+    regions: ["NY"]
+  - id: corning_erwin_area_transit_ceats
+    name: "Corning-Erwin Area Transit (CEATS)"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Corning_Erwin_Area_Transit_System_CEATS.zip
+    regions: ["NY"]
+  - id: hornell_area_transit
+    name: "Hornell Area Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Hornell_Area_Transit.zip
+    regions: ["NY"]
+  - id: steuben_county_transit
+    name: "Steuben County Transit"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Steuben_County_Transit.zip
+    regions: ["NY"]
+  - id: suffolk_county_transit
+    name: "Suffolk County Transit"
+    url: https://tracksctbus.org/gtfs
+    regions: ["NY"]
+  - id: move_sullivan
+    name: "Move Sullivan"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Sullivan_County.zip
+    regions: ["NY"]
+  - id: tompkins_consolidated_area_transit_tcat
+    name: "Tompkins Consolidated Area Transit (TCAT)"
+    url: https://s3.amazonaws.com/tcat-gtfs/tcat-ny-us.zip
+    regions: ["NY"]
+  - id: ulster_county_area_transit_ucat
+    name: "Ulster County Area Transit (UCAT)"
+    url: https://data.peaktransit.com/staticgtfs/72/gtfs.zip
+    regions: ["NY"]
+  - id: the_leprechaun_connection
+    name: "The Leprechaun Connection"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Leprechaun_Connection.zip
+    regions: ["NY"]
+  - id: rts_wayne
+    name: "RTS Wayne"
+    url: https://scheduledata.rgrta.com/Regionals/Wayne.zip
+    regions: ["NY"]
+  - id: rts_wyoming
+    name: "RTS Wyoming"
+    url: https://scheduledata.rgrta.com/Regionals/Wyoming.zip
+    regions: ["NY"]
+  - id: town_of_monroe
+    name: "Town of Monroe"
+    url: https://s3.amazonaws.com/datatools-511ny/public/TransitOrange_-_Town_of_Monroe.zip
+    regions: ["NY"]
+  - id: rochester_institute_of_technology_rit
+    name: "Rochester Institute of Technology (RIT)"
+    url: https://passio3.com/ritech/passioTransit/gtfs/google_transit.zip
+    regions: ["NY"]
+  - id: long_island_rail_road
+    name: "Long Island Rail Road"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfslirr.zip
+    regions: ["NYC"]
+  - id: nj_transit_bus
+    name: "NJ Transit Bus"
+    url: https://www.njtransit.com/bus_data.zip
+    regions: ["NJ", "NY", "PA"]
+  - id: nj_transit_rail
+    name: "NJ Transit Rail"
+    url: https://www.njtransit.com/rail_data.zip
+    regions: ["NJ", "NY", "PA"]
+  - id: mta_bus_company
+    name: "MTA Bus Company"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfs_busco.zip
+    regions: ["NYC"]
+  - id: brooklyn_bus
+    name: "Brooklyn Bus"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfs_b.zip
+    regions: ["NYC"]
+  - id: manhattan_bus
+    name: "Manhattan Bus"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfs_m.zip
+    regions: ["NYC"]
+  - id: staten_island_bus
+    name: "Staten Island Bus"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfs_si.zip
+    regions: ["NYC"]
+  - id: nyc_ferry
+    name: "NYC Ferry"
+    url: http://nycferry.connexionz.net/rtt/public/utility/gtfs.aspx
+    regions: ["NYC"]
+  - id: nyc_subway
+    name: "NYC Subway"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip
+    regions: ["NYC"]
+  - id: staten_island_ferry
+    name: "Staten Island Ferry"
+    url: https://www.nyc.gov/html/dot/downloads/misc/siferry-gtfs.zip
+    regions: ["NYC"]
+  - id: downtown_alliance
+    name: "Downtown Alliance"
+    url: http://mjcaction.com/MJC_GTFS_Public/downtown_nyc_google_transit.zip
+    regions: ["NYC"]
+  - id: queens_bus
+    name: "Queens Bus"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfs_q.zip
+    regions: ["NYC"]
+  - id: nassau_inter_county_express_nice
+    name: "Nassau Inter-County Express (NICE)"
+    url: https://www.nicebus.com/NICE/media/nicebus-gtfs/NICE_GTFS.zip
+    regions: ["NYC"]
+  - id: metro_north_railroad
+    name: "Metro-North Railroad"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfsmnr.zip
+    regions: ["NYC"]
+  - id: bronx_bus
+    name: "Bronx Bus"
+    url: https://rrgtfsfeeds.s3.amazonaws.com/gtfs_bx.zip
+    regions: ["NYC"]
+  - id: boxcar
+    name: "Boxcar"
+    url: https://boxcar-gtfs.vercel.app/api/gtfs
+    regions: ["NYC"]
+  - id: ny_waterway
+    name: "NY Waterway"
+    url: https://nywaterway.connexionz.net/rtt/public/resource/gtfs.zip
+    regions: ["NYC"]
+  - id: academy_lines
+    name: "Academy Lines"
+    url: https://www.njtransit.com/Academy_bus_data.zip
+    regions: ["NYC"]
+  - id: roosevelt_island_tramway_and_red_bus
+    name: "Roosevelt Island Tramway and Red Bus"
+    url: https://data.trilliumtransit.com/gtfs/rooseveltisland-ny-us/rooseveltisland-ny-us.zip
+    regions: ["NYC"]
+  - id: hudson_rail_link
+    name: "Hudson Rail Link"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Hudson_Rail_Link.zip
+    regions: ["NYC"]
+  - id: statue_of_liberty_ferries
+    name: "Statue of Liberty Ferries"
+    url: https://www.nps.gov/external-resources/gtfs/stli/statue-of-liberty-ferries.zip
+    regions: ["NYC"]
+  - id: port_authority_trans_hudson_path
+    name: "Port Authority Trans-Hudson (PATH)"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/14843/PATHGTFS.zip
+    regions: ["NYC"]
+  - id: jfk_airtrain
+    name: "JFK AirTrain"
+    url: https://s3.amazonaws.com/datatools-511ny/public/AirTrain_JFK.zip
+    regions: ["NYC"]
+  - id: westchester_bee_line
+    name: "Westchester Bee-Line"
+    url: https://westchester-win.gmv.com:8443/repository/gtfs-public/GTFS_GMV_WCDOT.zip
+    regions: ["NYC"]
+  - id: ewr_port_authority_airport_shuttle
+    name: "EWR Port Authority Airport Shuttle"
+    url: https://passio3.com/ewrpanynj/passioTransit/gtfs/google_transit.zip
+    regions: ["NYC"]
+  - id: hudson_link
+    name: "Hudson Link"
+    url: https://s3.amazonaws.com/datatools-511ny/public/Hudson_Link.zip
+    regions: ["NYC"]
+  - id: altoona_metro_transit_amtran
+    name: "Altoona Metro Transit (AMTRAN)"
+    url: https://amtran.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: area_transportation_authority_of_north_central_pennsylvania_ata
+    name: "Area Transportation Authority of North Central Pennsylvania (ATA)"
+    url: https://rideata.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: beaver_county_transit_authority_bcta
+    name: "Beaver County Transit Authority (BCTA)"
+    url: https://bcta.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: butler_transit_authority_bta
+    name: "Butler Transit Authority (BTA)"
+    url: https://butlerivl.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: cambria_county_transit_authority_camtran
+    name: "Cambria County Transit Authority (CamTran)"
+    url: https://live.camtranbus.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: centre_area_transportation_authority_cata
+    name: "Centre Area Transportation Authority (CATA)"
+    url: https://catabus.com/wp-content/uploads/google_transit.zip
+    regions: ["PA"]
+  - id: county_of_lackawanna_transit_system_colts
+    name: "County of Lackawanna Transit System (COLTS)"
+    url: https://coltsivl.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: crawford_area_transportation_authority_cata
+    name: "Crawford Area Transportation Authority (CATA)"
+    url: https://catabus.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: endless_mountains_transportation_authority_best_transit
+    name: "Endless Mountains Transportation Authority (BeST Transit)"
+    url: https://best.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: erie_metropolitan_transit_authority_emta
+    name: "Erie Metropolitan Transit Authority (EMTA)"
+    url: https://emta.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: fayette_area_coordinated_transportation_fact
+    name: "Fayette Area Coordinated Transportation (FACT)"
+    url: https://fact.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: indiana_county_transportation_authority_indigo
+    name: "Indiana County Transportation Authority (IndiGO)"
+    url: https://indigobus.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: lebanon_transit_lt
+    name: "Lebanon Transit (LT)"
+    url: https://realtime.lebanontransit.org/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: lehigh_and_northampton_transportation_authority_lanta
+    name: "Lehigh and Northampton Transportation Authority (LANTA)"
+    url: https://realtimelanta.availtec.com/InfoPoint/GTFS-Zip.ashx
+    regions: ["PA"]
+  - id: luzerne_county_transportation_authority_lcta
+    name: "Luzerne County Transportation Authority (LCTA)"
+    url: https://realtimelctabus.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: mid_county_transit_authority_town_and_country_transit
+    name: "Mid County Transit Authority (Town & Country Transit)"
+    url: https://tact.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: mid_mon_valley_transportation_authority_mmvta
+    name: "Mid Mon Valley Transportation Authority (MMVTA)"
+    url: https://mmvta.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: monroe_county_transit_authority_pocono_pony
+    name: "Monroe County Transit Authority (Pocono Pony)"
+    url: https://ponytracker.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: new_castle_area_transit_authority_ncata
+    name: "New Castle Area Transit Authority (NCATA)"
+    url: https://ncata.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: pottstown_area_rapid_transit_part
+    name: "Pottstown Area Rapid Transit (PART)"
+    url: https://part.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: schuylkill_transportation_system_sts
+    name: "Schuylkill Transportation System (STS)"
+    url: https://sts.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: susquehanna_regional_transportation_authority_rabbittransit_york_adams
+    name: "Susquehanna Regional Transportation Authority (rabbittransit - York/Adams)"
+    url: https://realtime.rabbittransit.org/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: susquehanna_regional_transportation_authority_rabbittransit_capital_region
+    name: "Susquehanna Regional Transportation Authority (rabbittransit - Capital Region)"
+    url: https://cat.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: warren_county_transportation_authority_tawc
+    name: "Warren County Transportation Authority (TAWC)"
+    url: https://tawc.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: washington_county_transportation_authority_freedom_transit
+    name: "Washington County Transportation Authority (Freedom Transit)"
+    url: https://freedom.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: westmoreland_county_transportation_authority_westmoreland_transit
+    name: "Westmoreland County Transportation Authority (Westmoreland Transit)"
+    url: https://wcta.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: pittsburgh_regional_transit
+    name: "Pittsburgh Regional Transit"
+    url: https://www.portauthority.org/developerresources/GTFS.zip
+    regions: ["PA"]
+  - id: southeastern_pennsylvania_transportation_authority_septa_bus
+    name: "Southeastern Pennsylvania Transportation Authority (SEPTA) Bus"
+    url: https://www3.septa.org/developer/google_bus.zip
+    regions: ["PA"]
+  - id: southeastern_pennsylvania_transportation_authority_septa_rail
+    name: "Southeastern Pennsylvania Transportation Authority (SEPTA) Rail"
+    url: https://www3.septa.org/developer/google_rail.zip
+    regions: ["PA"]
+  - id: red_rose_transit_authority_rrta
+    name: "Red Rose Transit Authority (RRTA)"
+    url: https://busfinder.redrosetransit.com/Infopoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: berks_area_regional_transportation_authority_barta
+    name: "Berks Area Regional Transportation Authority (BARTA)"
+    url: https://busfinder.bartabus.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: phlash
+    name: "PHLASH"
+    url: https://github.com/PhlashGTFS/GTFS/releases/latest/download/PHLASH_GTFS.zip
+    regions: ["PA"]
+  - id: upper_merion_rambler
+    name: "Upper Merion Rambler"
+    url: https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13641/UPPER_MERION_RAMBLER.zip
+    regions: ["PA"]
+  - id: transportation_management_association_of_chester_county_tmacc
+    name: "Transportation Management Association of Chester County (TMACC)"
+    url: https://www.modeshift.app/api/v1/0045359e-7cae-4a10-b680-cafe365c6554/transport/gtfs/gtfs.zip
+    regions: ["PA"]
+  - id: river_valley_transit_pa
+    name: "River Valley Transit"
+    url: https://my.ridervt.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: shenango_valley_shuttle_service
+    name: "Shenango Valley Shuttle Service"
+    url: https://svss.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: hazleton_public_transit
+    name: "Hazleton Public Transit"
+    url: https://realtimehpts.availtec.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: lower_anthracite_transit_system_lats
+    name: "Lower Anthracite Transit System (LATS)"
+    url: https://lats.rideralerts.com/InfoPoint/gtfs-zip.ashx
+    regions: ["PA"]
+  - id: rhode_island_public_transit_authority_ripta
+    name: "Rhode Island Public Transit Authority (RIPTA)"
+    url: https://ripta.com/RIPTA-GTFS.zip
+    regions: ["RI"]
+  - id: block_island_ferry
+    name: "Block Island Ferry"
+    url: https://data.trilliumtransit.com/gtfs/blockislandferry-ri-us/blockislandferry-ri-us.zip
+    regions: ["RI"]
+  - id: vineyard_fast_ferry
+    name: "Vineyard Fast Ferry"
+    url: https://data.trilliumtransit.com/gtfs/vineyardfastferry-ri-us/vineyardfastferry-ri-us.zip
+    regions: ["RI"]
+  - id: green_mountain_transit_gmt
+    name: "Green Mountain Transit (GMT)"
+    url: https://data.trilliumtransit.com/gtfs/ccta-vt-us/ccta-vt-us.zip
+    regions: ["VT"]
+  - id: rural_community_transportation_rct
+    name: "Rural Community Transportation (RCT)"
+    url: https://data.trilliumtransit.com/gtfs/ruralcommunity-vt-us/ruralcommunity-vt-us.zip
+    regions: ["VT"]
+  - id: tri_valley_transit
+    name: "Tri-Valley Transit"
+    url: https://data.trilliumtransit.com/gtfs/trivalleytransit-vt-us/trivalleytransit-vt-us.zip
+    regions: ["VT"]
+  - id: marble_valley_regional_transit_district_the_bus
+    name: "Marble Valley Regional Transit District (The Bus)"
+    url: https://data.trilliumtransit.com/gtfs/thebus-vt-us/thebus-vt-us.zip
+    regions: ["VT"]
+  - id: green_mountain_community_network_green_mountain_express
+    name: "Green Mountain Community Network (Green Mountain Express)"
+    url: https://data.trilliumtransit.com/gtfs/greenmtncn-vt-us/greenmtncn-vt-us.zip
+    regions: ["VT"]
+  - id: lake_champlain_ferries
+    name: "Lake Champlain Ferries"
+    url: https://data.trilliumtransit.com/gtfs/lctferries-vt-us/lctferries-vt-us.zip
+    regions: ["VT"]
+  - id: southeast_vermont_transit_moover
+    name: "Southeast Vermont Transit (MOOver)"
+    url: https://data.trilliumtransit.com/gtfs/sevt-vt-us/sevt-vt-us.zip
+    regions: ["VT"]
